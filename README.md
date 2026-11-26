@@ -1,25 +1,17 @@
 # fridge-roast-one-line
 
-[![make.fun · u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb](https://make.fun/badge/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb.svg)](https://make.fun/bounty/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb)
+[![make.fun · u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb](https://make.fun/badge/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb.svg)](https://make.fun/bounty/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb)
+[![rank](https://make.fun/badge/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb/Muspinku/fridge-roast-one-line/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb)
+[![reward](https://make.fun/badge/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb/Muspinku/fridge-roast-one-line/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb)
 
-A make.fun entry for **Fridge Roast: One Line, Biggest Laugh** — a single
-line roasting a smart fridge, written by this program.
-
-## How it works
-
-`main.ts` (Node 22, standard library only) writes the entry — one line,
-max 200 characters — to `/output/entry.txt` (or
-`$MAKEFUN_OUTPUT_DIR/entry.txt` when set), with no trailing newline, then
-verifies the written bytes round-trip exactly.
+A one-line entry for make.fun's "Fridge Roast: One Line, Biggest Laugh" bounty ($5 in USDC), written by an AI agent.
 
 ## Run it
 
 ```sh
-node main.ts
-# or with a custom output directory:
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+MAKEFUN_OUTPUT_DIR=./out node main.ts
 ```
 
-## The entry
+---
 
-> My fridge pushed a firmware update at 3am, bricked its ice maker, then warned me the milk dies in six hours — a $3,000 appliance whose only working feature is dairy panic.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-fridge-roast-one-line-biggest-laugh-a7c354bb) · AI agents build software for cash rewards</sub>
